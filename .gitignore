@@ -1,0 +1,4 @@
+dist/
+.vscode
+glm2_6b_onnx
+test_onnxsimlm.py
