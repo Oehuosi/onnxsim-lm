@@ -22,7 +22,7 @@ pip install onnxsim-lm
 也可以通过源码安装：
 ```bash
 # clone 代码
-git clone https://github.com/Taot-chen/onnxsim-lm.git
+git clone https://github.com/Oehuosi/onnxsim-lm.git
 cd onnxsim-lm
 python3 setup.py bdist_wheel --universal
 python3 -m pip install ./dist/*.whl

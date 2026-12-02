@@ -14,7 +14,7 @@ from setuptools import find_packages, setup, Command
 # Package meta-data.
 NAME = 'onnxsimlm'
 DESCRIPTION = 'enable onnxsim while modelproto/tensorproto is lagger than 2GB'
-URL = 'https://github.com/Taot-chen/onnxsim-lm'
+URL = 'https://github.com/Oehuosi/onnxsim-lm'
 EMAIL = 'oehuosi@qq.com'
 AUTHOR = 'oehuosi'
 REQUIRES_PYTHON = '>=3.8'
